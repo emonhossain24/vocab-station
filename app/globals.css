@@ -169,31 +169,46 @@ p{color:#6b7288}.sidebar .nav-item{color:#7f839b}.page-intro p{color:#7a7c95}.me
 @media(max-width:650px){.progress-heading>.progress-top-row{gap:10px!important;align-items:center!important}.progress-heading>.progress-top-row>.target-date{min-width:130px!important;max-width:160px!important;padding:9px 10px!important}.progress-heading>.progress-top-row>.progress-copy>h1{font-size:24px!important}}
 
 
-/* Optional dark appearance. Theme preference is stored locally and does not affect learner data. */
-html.dark{color-scheme:dark;--green:#8fbea0;--ink:#e5eee8;--muted:#a0afa5;--border:#34443a;--bg:#111a15}
-html.dark body{background:#111a15;color:#e5eee8}
-html.dark .topbar,html.dark .sidebar,html.dark .panel,html.dark .stat,html.dark .learning-card,html.dark .flashcard,html.dark .compact-profile,html.dark .weekly-mocks,html.dark .login-account-panel,html.dark .profile-extra-settings,html.dark .result-modal,html.dark .modal,html.dark .admin-panel,html.dark .admin-card{background:#1a251e!important;color:#e5eee8;border-color:#34443a!important}
-html.dark .app,html.dark main{color:#e5eee8}
-html.dark h1,html.dark h2,html.dark h3,html.dark strong,html.dark label,html.dark .brand,html.dark .word-area h3{color:#e5eee8}
-html.dark p,html.dark small,html.dark .muted,html.dark .eyebrow,html.dark .save-indicator{color:#a0afa5}
-html.dark .topbar{border-color:#34443a}
-html.dark .project-promo,html.dark .track-card,html.dark .session-tabs,html.dark .email-auth-tabs,html.dark .annotated-sentence,html.dark .suggested-sentence,html.dark .sentence-issue,html.dark .sequence-card,html.dark .empty,html.dark .profile-extra-settings{background:#202e25!important;color:#e5eee8;border-color:#3a4b40!important}
-html.dark .project-promo strong,html.dark .project-promo small,html.dark .project-promo em,html.dark .nav-item,html.dark .text-button,html.dark a{color:#c5d8cb}
-html.dark .nav-item.active,html.dark .session-tabs button.selected,html.dark .email-auth-tabs button.active{background:#304638!important;color:#e5eee8}
-html.dark .flashcard,html.dark .learning-card .flashcard{background:#202d24!important;border-color:#3a4b40!important}
-html.dark .word-area h3{color:#d6eadb}
-html.dark .word-type,html.dark .pill,html.dark .difficulty,html.dark .reveal{background:#2b3b30;color:#c5d8cb;border-color:#405446}
-html.dark .card-bottom,html.dark .learning-card .practice-studio,html.dark .learning-card .sentence-writer{border-color:#3a4b40}
-html.dark input,html.dark select,html.dark textarea,html.dark .profile-basic-fields input,html.dark .profile-basic-fields select,html.dark .email-auth-form input,html.dark .ai-settings input:not([type=checkbox]){background:#121b16!important;color:#e5eee8!important;border-color:#405446!important}
-html.dark input::placeholder,html.dark textarea::placeholder{color:#87998d}
-html.dark .outline,html.dark .secondary{background:#202d24;color:#d4e3d8;border-color:#405446}
+/* Professional charcoal dark theme; the original light theme remains unchanged. */
+html.dark{
+ color-scheme:dark;
+ --green:#91b99d;
+ --ink:#e8edf3;
+ --muted:#a7b3c0;
+ --border:#354252;
+ --bg:#111821;
+}
+html.dark body{background:#111821;color:#e8edf3}
+html.dark .app,html.dark main{color:#e8edf3}
+html.dark .topbar,html.dark .sidebar,html.dark .panel,html.dark .stat,html.dark .learning-card,html.dark .flashcard,html.dark .compact-profile,html.dark .weekly-mocks,html.dark .login-account-panel,html.dark .profile-extra-settings,html.dark .result-modal,html.dark .modal,html.dark .admin-panel,html.dark .admin-card{
+ background:#1b2632!important;color:#e8edf3;border-color:#354252!important;
+}
+html.dark h1,html.dark h2,html.dark h3,html.dark h4,html.dark strong,html.dark label,html.dark .brand,html.dark .word-area h3{color:#edf2f7}
+html.dark p,html.dark small,html.dark .muted,html.dark .eyebrow,html.dark .save-indicator{color:#a7b3c0}
+html.dark .project-promo,html.dark .track-card,html.dark .session-tabs,html.dark .email-auth-tabs,html.dark .annotated-sentence,html.dark .suggested-sentence,html.dark .sentence-issue,html.dark .sequence-card,html.dark .empty,html.dark .profile-extra-settings{
+ background:#222f3d!important;color:#e8edf3;border-color:#3b4a5b!important;
+}
+html.dark .project-promo strong,html.dark .project-promo small,html.dark .project-promo em,html.dark .nav-item,html.dark .text-button,html.dark a{color:#c4d8ca}
+html.dark .nav-item.active,html.dark .session-tabs button.selected,html.dark .email-auth-tabs button.active{background:#30483a!important;color:#f1f6f2}
+html.dark .flashcard,html.dark .learning-card .flashcard{background:#202d3a!important;border-color:#3b4a5b!important}
+html.dark .word-area h3{color:#dcebe0}
+html.dark .word-type,html.dark .pill,html.dark .difficulty,html.dark .reveal{background:#2b3b49;color:#d6e4da;border-color:#455665}
+html.dark .card-bottom,html.dark .learning-card .practice-studio,html.dark .learning-card .sentence-writer{border-color:#3b4a5b}
+html.dark input,html.dark select,html.dark textarea,html.dark .profile-basic-fields input,html.dark .profile-basic-fields select,html.dark .email-auth-form input,html.dark .ai-settings input:not([type=checkbox]){
+ background:#131d28!important;color:#edf2f7!important;border-color:#435365!important;
+}
+html.dark input::placeholder,html.dark textarea::placeholder{color:#91a0af}
+html.dark .outline,html.dark .secondary{background:#253342;color:#e0e8ef;border-color:#435365}
 html.dark .primary{background:#47785a;color:#fff;border-color:#47785a}
-html.dark .day-selector button,html.dark .overview-controls button,html.dark .studio-tabs button{background:#202d24;color:#d4e3d8;border-color:#405446}
+html.dark button:disabled{opacity:.55}
+html.dark .day-selector button,html.dark .overview-controls button,html.dark .studio-tabs button{background:#253342;color:#dce5ed;border-color:#435365}
 html.dark .day-selector button.selected,html.dark .overview-controls button.selected,html.dark .studio-tabs button.active{background:#365641;color:#fff}
-html.dark .stat-icon,html.dark .avatar,html.dark .project-promo-mark{background:#304438;color:#c9e0d0}
-html.dark .progress,html.dark .progress i{background:#35473a}
-html.dark .divider,html.dark hr{border-color:#34443a}
-html.dark .theme-toggle{background:#26372c;border-color:#405446;color:#d9e9de}
+html.dark .stat-icon,html.dark .avatar,html.dark .project-promo-mark{background:#304638;color:#d4e7d9}
+html.dark .progress,html.dark .progress i{background:#354656}
+html.dark .divider,html.dark hr{border-color:#354252}
+html.dark table,html.dark th,html.dark td{border-color:#354252}
+html.dark ::selection{background:#426b50;color:#fff}
+html.dark .theme-toggle{background:#263646;border-color:#455668;color:#e0e9f1}
 .theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:8px 11px;border:1px solid var(--border);border-radius:8px;background:#f4f7f1;color:#47634f;font-size:12px;font-weight:650;white-space:nowrap;cursor:pointer}
 .theme-toggle:hover{filter:brightness(.96)}
 .login-theme-toggle{position:absolute;top:20px;right:24px}
